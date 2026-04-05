@@ -1,0 +1,150 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36">
+  <diagram name="Page-1" id="-tiSHV3TeldYR_zXcHdW">
+    <mxGraphModel dx="774" dy="451" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="qVI_PWesfumqXAs8ESFN-4" edge="1" parent="1" source="qVI_PWesfumqXAs8ESFN-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="qVI_PWesfumqXAs8ESFN-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="170" />
+              <mxPoint x="310" y="170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-5" connectable="0" parent="qVI_PWesfumqXAs8ESFN-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Login" vertex="1">
+          <mxGeometry relative="1" x="0.0047" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-6" edge="1" parent="1" source="qVI_PWesfumqXAs8ESFN-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="qVI_PWesfumqXAs8ESFN-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="210" />
+              <mxPoint x="310" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-7" connectable="0" parent="qVI_PWesfumqXAs8ESFN-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Select Transfer Option" vertex="1">
+          <mxGeometry relative="1" x="-0.014" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-8" edge="1" parent="1" source="qVI_PWesfumqXAs8ESFN-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="qVI_PWesfumqXAs8ESFN-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="260" />
+              <mxPoint x="310" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-9" connectable="0" parent="qVI_PWesfumqXAs8ESFN-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Enter Recipient &amp;amp; Amount" vertex="1">
+          <mxGeometry relative="1" x="-0.0047" y="1" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-10" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="310.5" y="290" />
+              <mxPoint x="310.5" y="290" />
+            </Array>
+            <mxPoint x="200" y="290" as="sourcePoint" />
+            <mxPoint x="414" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-12" connectable="0" parent="qVI_PWesfumqXAs8ESFN-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Confirm Transaction" vertex="1">
+          <mxGeometry relative="1" x="-0.0047" y="2" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;User&lt;/div&gt;" vertex="1">
+          <mxGeometry height="350" width="20" x="190" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-13" edge="1" parent="1" source="qVI_PWesfumqXAs8ESFN-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="qVI_PWesfumqXAs8ESFN-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="310" />
+              <mxPoint x="530" y="310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-14" connectable="0" parent="qVI_PWesfumqXAs8ESFN-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Verify Details" vertex="1">
+          <mxGeometry relative="1" x="0.0042" y="3" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-17" edge="1" parent="1" source="qVI_PWesfumqXAs8ESFN-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="qVI_PWesfumqXAs8ESFN-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="370" />
+              <mxPoint x="530" y="370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-18" connectable="0" parent="qVI_PWesfumqXAs8ESFN-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;li data-section-id=&quot;kivrye&quot; data-start=&quot;1002&quot; data-end=&quot;1051&quot;&gt;&lt;span data-start=&quot;1033&quot; data-end=&quot;1051&quot;&gt;Process Transfer&lt;/span&gt;&lt;/li&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0042" y="2" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-21" edge="1" parent="1" source="qVI_PWesfumqXAs8ESFN-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="qVI_PWesfumqXAs8ESFN-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="420" />
+              <mxPoint x="310" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-22" connectable="0" parent="qVI_PWesfumqXAs8ESFN-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Confirmation Message" vertex="1">
+          <mxGeometry relative="1" x="-0.0234" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Banking System" vertex="1">
+          <mxGeometry height="350" width="100" x="364" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-26" parent="qVI_PWesfumqXAs8ESFN-2" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="45" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-25" parent="qVI_PWesfumqXAs8ESFN-2" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="30" width="10" x="45" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-15" edge="1" parent="1" source="qVI_PWesfumqXAs8ESFN-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="qVI_PWesfumqXAs8ESFN-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="340" />
+              <mxPoint x="540" y="340" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-16" connectable="0" parent="qVI_PWesfumqXAs8ESFN-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Verification OK" vertex="1">
+          <mxGeometry relative="1" x="0.0042" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-19" edge="1" parent="1" source="qVI_PWesfumqXAs8ESFN-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="qVI_PWesfumqXAs8ESFN-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="400" />
+              <mxPoint x="530" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-20" connectable="0" parent="qVI_PWesfumqXAs8ESFN-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Transfer Success" vertex="1">
+          <mxGeometry relative="1" x="0.0042" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-3" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Bank Server" vertex="1">
+          <mxGeometry height="350" width="100" x="600" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-23" parent="qVI_PWesfumqXAs8ESFN-3" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="30" width="10" x="45" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="qVI_PWesfumqXAs8ESFN-24" parent="qVI_PWesfumqXAs8ESFN-3" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="30" width="10" x="45" y="290" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

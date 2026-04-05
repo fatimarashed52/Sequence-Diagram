@@ -1,0 +1,119 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36">
+  <diagram name="Page-1" id="-zLSnwIHlhyLiRU_59CJ">
+    <mxGraphModel dx="774" dy="451" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="AfGK0DtpIt8dhYywTgKc-4" edge="1" parent="1" source="AfGK0DtpIt8dhYywTgKc-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="AfGK0DtpIt8dhYywTgKc-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="110" />
+              <mxPoint x="260" y="110" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AfGK0DtpIt8dhYywTgKc-5" connectable="0" parent="AfGK0DtpIt8dhYywTgKc-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&amp;nbsp;Enter pickup &amp;amp; destination" vertex="1">
+          <mxGeometry relative="1" x="-0.0042" y="-1" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AfGK0DtpIt8dhYywTgKc-8" edge="1" parent="1" source="AfGK0DtpIt8dhYywTgKc-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="AfGK0DtpIt8dhYywTgKc-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="200" />
+              <mxPoint x="260" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AfGK0DtpIt8dhYywTgKc-9" connectable="0" parent="AfGK0DtpIt8dhYywTgKc-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Select ride &amp;amp; confirm" vertex="1">
+          <mxGeometry relative="1" x="0.0042" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AfGK0DtpIt8dhYywTgKc-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;User&lt;/div&gt;" vertex="1">
+          <mxGeometry height="300" width="20" x="130" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="AfGK0DtpIt8dhYywTgKc-6" edge="1" parent="1" source="AfGK0DtpIt8dhYywTgKc-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="AfGK0DtpIt8dhYywTgKc-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="150" />
+              <mxPoint x="260" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AfGK0DtpIt8dhYywTgKc-7" connectable="0" parent="AfGK0DtpIt8dhYywTgKc-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Show drivers &amp;amp; fares" vertex="1">
+          <mxGeometry relative="1" x="-0.0208" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AfGK0DtpIt8dhYywTgKc-10" edge="1" parent="1" source="AfGK0DtpIt8dhYywTgKc-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="AfGK0DtpIt8dhYywTgKc-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="510" y="220" />
+              <mxPoint x="510" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AfGK0DtpIt8dhYywTgKc-11" connectable="0" parent="AfGK0DtpIt8dhYywTgKc-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Assign ride" vertex="1">
+          <mxGeometry relative="1" x="0.0036" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AfGK0DtpIt8dhYywTgKc-12" edge="1" parent="1" source="AfGK0DtpIt8dhYywTgKc-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="AfGK0DtpIt8dhYywTgKc-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="270" y="250" />
+              <mxPoint x="270" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AfGK0DtpIt8dhYywTgKc-13" connectable="0" parent="AfGK0DtpIt8dhYywTgKc-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Driver details" vertex="1">
+          <mxGeometry relative="1" x="-0.0042" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AfGK0DtpIt8dhYywTgKc-14" edge="1" parent="1" source="AfGK0DtpIt8dhYywTgKc-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="AfGK0DtpIt8dhYywTgKc-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="510" y="280" />
+              <mxPoint x="510" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AfGK0DtpIt8dhYywTgKc-15" connectable="0" parent="AfGK0DtpIt8dhYywTgKc-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Notify driver" vertex="1">
+          <mxGeometry relative="1" x="0.0036" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AfGK0DtpIt8dhYywTgKc-16" edge="1" parent="1" source="AfGK0DtpIt8dhYywTgKc-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="AfGK0DtpIt8dhYywTgKc-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="310" />
+              <mxPoint x="260" y="310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AfGK0DtpIt8dhYywTgKc-17" connectable="0" parent="AfGK0DtpIt8dhYywTgKc-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Ride tracking" vertex="1">
+          <mxGeometry relative="1" x="0.0125" y="-1" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AfGK0DtpIt8dhYywTgKc-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Ride System" vertex="1">
+          <mxGeometry height="300" width="100" x="330" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="AfGK0DtpIt8dhYywTgKc-18" parent="AfGK0DtpIt8dhYywTgKc-2" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="60" width="10" x="45" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="AfGK0DtpIt8dhYywTgKc-20" parent="AfGK0DtpIt8dhYywTgKc-2" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="45" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="AfGK0DtpIt8dhYywTgKc-3" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Driver" vertex="1">
+          <mxGeometry height="300" width="100" x="610" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="AfGK0DtpIt8dhYywTgKc-19" parent="AfGK0DtpIt8dhYywTgKc-3" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="30" width="10" x="45" y="240" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,135 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36">
+  <diagram name="Page-1" id="SPfVZb3QgTcWSnJowYQ4">
+    <mxGraphModel dx="774" dy="451" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sgLkx-Vy85Cbw6p1jCGC-4" edge="1" parent="1" source="sgLkx-Vy85Cbw6p1jCGC-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="sgLkx-Vy85Cbw6p1jCGC-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="150" />
+              <mxPoint x="280" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sgLkx-Vy85Cbw6p1jCGC-5" connectable="0" parent="sgLkx-Vy85Cbw6p1jCGC-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Search Flights" vertex="1">
+          <mxGeometry relative="1" x="0.013" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sgLkx-Vy85Cbw6p1jCGC-8" edge="1" parent="1" source="sgLkx-Vy85Cbw6p1jCGC-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="sgLkx-Vy85Cbw6p1jCGC-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="320" y="210" />
+              <mxPoint x="320" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sgLkx-Vy85Cbw6p1jCGC-9" connectable="0" parent="sgLkx-Vy85Cbw6p1jCGC-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Select Flight" vertex="1">
+          <mxGeometry relative="1" x="-0.0043" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sgLkx-Vy85Cbw6p1jCGC-10" edge="1" parent="1" source="sgLkx-Vy85Cbw6p1jCGC-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="sgLkx-Vy85Cbw6p1jCGC-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="250" />
+              <mxPoint x="280" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sgLkx-Vy85Cbw6p1jCGC-11" connectable="0" parent="sgLkx-Vy85Cbw6p1jCGC-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Enter Passenger Details" vertex="1">
+          <mxGeometry relative="1" x="0.013" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sgLkx-Vy85Cbw6p1jCGC-12" edge="1" parent="1" source="sgLkx-Vy85Cbw6p1jCGC-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="sgLkx-Vy85Cbw6p1jCGC-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="270" y="280" />
+              <mxPoint x="270" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sgLkx-Vy85Cbw6p1jCGC-13" connectable="0" parent="sgLkx-Vy85Cbw6p1jCGC-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Make Payment" vertex="1">
+          <mxGeometry relative="1" x="0.0043" y="1" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sgLkx-Vy85Cbw6p1jCGC-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Customer&lt;/div&gt;" vertex="1">
+          <mxGeometry height="300" width="20" x="150" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="sgLkx-Vy85Cbw6p1jCGC-6" edge="1" parent="1" source="sgLkx-Vy85Cbw6p1jCGC-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="sgLkx-Vy85Cbw6p1jCGC-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="270" y="180" />
+              <mxPoint x="270" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sgLkx-Vy85Cbw6p1jCGC-7" connectable="0" parent="sgLkx-Vy85Cbw6p1jCGC-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Display Flight Options" vertex="1">
+          <mxGeometry relative="1" x="-0.013" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sgLkx-Vy85Cbw6p1jCGC-14" edge="1" parent="1" source="sgLkx-Vy85Cbw6p1jCGC-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="sgLkx-Vy85Cbw6p1jCGC-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="520" y="300" />
+              <mxPoint x="520" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sgLkx-Vy85Cbw6p1jCGC-15" connectable="0" parent="sgLkx-Vy85Cbw6p1jCGC-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Process Payment" vertex="1">
+          <mxGeometry relative="1" x="-0.0037" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sgLkx-Vy85Cbw6p1jCGC-18" edge="1" parent="1" source="sgLkx-Vy85Cbw6p1jCGC-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="sgLkx-Vy85Cbw6p1jCGC-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="360" />
+              <mxPoint x="290" y="360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sgLkx-Vy85Cbw6p1jCGC-19" connectable="0" parent="sgLkx-Vy85Cbw6p1jCGC-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span data-start=&quot;2111&quot; data-end=&quot;2144&quot;&gt;Booking Confirmation + E-ticket&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.013" y="1" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sgLkx-Vy85Cbw6p1jCGC-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Airline System" vertex="1">
+          <mxGeometry height="300" width="100" x="340" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="sgLkx-Vy85Cbw6p1jCGC-21" parent="sgLkx-Vy85Cbw6p1jCGC-2" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="60" width="10" x="45" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="sgLkx-Vy85Cbw6p1jCGC-22" parent="sgLkx-Vy85Cbw6p1jCGC-2" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="30" width="10" x="45" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="sgLkx-Vy85Cbw6p1jCGC-23" parent="sgLkx-Vy85Cbw6p1jCGC-2" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="20" width="10" x="45" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="sgLkx-Vy85Cbw6p1jCGC-16" edge="1" parent="1" source="sgLkx-Vy85Cbw6p1jCGC-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="sgLkx-Vy85Cbw6p1jCGC-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="520" y="340" />
+              <mxPoint x="520" y="340" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sgLkx-Vy85Cbw6p1jCGC-17" connectable="0" parent="sgLkx-Vy85Cbw6p1jCGC-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Payment Success" vertex="1">
+          <mxGeometry relative="1" x="0.0185" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sgLkx-Vy85Cbw6p1jCGC-3" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Payment Gateway" vertex="1">
+          <mxGeometry height="300" width="100" x="610" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="sgLkx-Vy85Cbw6p1jCGC-20" parent="sgLkx-Vy85Cbw6p1jCGC-3" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="45" y="220" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
